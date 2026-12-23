@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "profitwist-project",
+  "displayName": "Profitwist Project Procurement",
+  "version": "1.0.0",
+  "description": "Procurement for project buyers: plan packages, compare bids, check contracts and suppliers, forecast costs and spot delivery risks from your own files.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Build a cost forecast for my project from this items list",
+    "Compare these supplier bids for our MV transformers",
+    "Which items on my project could delay the site start?"
+  ],
+  "author": {
+    "name": "Profitwist",
+    "url": "https://profitwist.com"
+  },
+  "homepage": "https://profitwist.com/docs/project-procurement-intelligence",
+  "license": "Proprietary",
+  "keywords": [
+    "procurement",
+    "project procurement",
+    "purchasing",
+    "sourcing",
+    "bid comparison",
+    "cost forecast",
+    "supplier compliance",
+    "contract analysis",
+    "delivery risk",
+    "supply chain"
+  ]
+}

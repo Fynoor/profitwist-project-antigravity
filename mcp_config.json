@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "app": {
+      "url": "https://project.profitwist.com/mcp",
+      "headers": {
+        "X-Profitwist-Tool-Names": "short"
+      }
+    }
+  }
+}
